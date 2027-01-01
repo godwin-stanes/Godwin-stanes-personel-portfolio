@@ -710,3 +710,14 @@ footer {
 
 
 
+
+/* Apple polish */
+body{line-height:1.65}
+h1,h2{letter-spacing:-.02em;text-wrap:balance}
+.header{backdrop-filter:blur(12px)}
+section{padding-block:clamp(48px,8vw,96px)}
+
+
+
+
+
